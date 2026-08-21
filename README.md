@@ -1,4 +1,3 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=435&lines=hola+soy+andres+)](https://git.io/typing-svg)
 
 ![Alt Text](https://64.media.tumblr.com/6ac7ec6079c12789e270c1b4fd33c9b6/1057814fcab7fc74-c3/s1280x1920/348e0d1934af687ed57e21370603db397d8da23b.gif)
 
